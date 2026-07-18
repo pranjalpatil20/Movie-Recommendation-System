@@ -7,7 +7,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 st.title("🍿Movie Recommendation System 🎥")
 
-df = pd.read_csv(r"C:\Users\Administrator\Desktop\Internship\Projects\NLP Projects\Movie Recommendation System\final_data.csv")
+df = pd.read_csv("final_data.csv")
 
 # if not os.path.exists("similarities.pkl"):
 # 
